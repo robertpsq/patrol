@@ -42,7 +42,7 @@ Only the name and divisional rank are taken from the roster. The departmental ra
 | ESD Probationary Tactical Medic                                   | Deputy Sheriff               |
 | CSD Probationary Tactical Canine Handler                          | Deputy Sheriff               |
 | CSD Tactical Canine Handler / Senior Tactical Canine Handler      | Bonus I / Bonus II           |
-| SED Probationary Team Member / Team Member / Team Scout           | Deputy Sheriff / Bonus I / Bonus II |
+| SED Probationary Team Member / Team Member / Probationary Team Scout / Team Scout | Deputy Sheriff / Bonus I / Deputy Sheriff / Bonus II |
 
 In the Squad Members form, picking a divisional rank fills in the Rank the same way (it can still be changed).
 

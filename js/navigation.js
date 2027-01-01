@@ -2,6 +2,8 @@
   const G = [
     ["Patrol Reports", [
       ["arrest-report", "Arrest Report", "Document an arrest: charges, sentencing, bail and narrative."],
+      ["parking", "Parking Ticket", "Issue a parking ticket with its violations, fines and photographs."],
+      ["infraction", "Traffic Infraction Report", "Cite a driver after a traffic stop: infractions, fines and narrative."],
       ["incident", "Incident Report", "Fill in an incident report."],
       ["supp", "Supplemental Report", "Add a supplemental to an incident report."],
       ["task-list", "Task List", "Establish clear tasks and who handles them on an incident report."],
@@ -107,6 +109,8 @@
     tc: { mono: "TC" },
     trespass: { mono: "TRES" },
     impound: { mono: "IMP" },
+    parking: { mono: "PARK" },
+    infraction: { mono: "TIR" },
     uof: { mono: "UOF" },
     "king-patrol": { mono: "KING" },
     apb: { mono: "APB" },
@@ -284,9 +288,11 @@
     spark: '<path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/>',
     layers: '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',
     grid: '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
+    park: '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M10 16V8h3a2.5 2.5 0 0 1 0 5h-3"/>',
+    ticket: '<path d="M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z"/><path d="M14 7v10" stroke-dasharray="2 2"/>',
     bank: '<path d="M3 9l9-5 9 5M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18"/>',
   };
-  const FORM_IC = { sheriff: "shield", "arrest-report": "shield", incident: "file", supp: "filePlus", "uof-supp": "filePlus", "task-list": "list", subject: "user", tc: "car", trespass: "ban", impound: "car", uof: "alert",
+  const FORM_IC = { sheriff: "shield", "arrest-report": "shield", incident: "file", supp: "filePlus", "uof-supp": "filePlus", "task-list": "list", subject: "user", tc: "car", trespass: "ban", impound: "car", parking: "park", infraction: "ticket", uof: "alert",
     "king-patrol": "crown", apb: "mega", "arrest-warrant": "scales", "search-warrant": "search", "electronic-surveillance-warrant": "eye",
     "financial-service-warrant": "coin", card: "card", notices: "crown", "notices-commendations": "spark", depmail: "mail", email: "send", deputy: "id", updates: "spark", chatlog: "search" };
   const PANEL_IC = { "Patrol Reports": "shield", "Warrant Services": "scales", Generators: "layers", Miscellaneous: "grid", Bureaus: "bank", Administration: "id" };

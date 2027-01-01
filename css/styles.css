@@ -3231,6 +3231,71 @@ button.b.p:not(:disabled):hover::after{transform:translateX(-120%);transition:no
   display: none;
 }
 
+/* Parking Ticket + Traffic Infraction Report */
+.pr-sub[hidden],
+#parking-impound-btn[hidden],
+#infraction-impound-btn[hidden],
+#infraction-regen[hidden] {
+  display: none;
+}
+#f-parking .civ-toggle,
+#f-infraction .civ-toggle {
+  margin-top: 14px;
+}
+.pr-sub {
+  margin-top: 4px;
+}
+.pr-reasons {
+  margin-top: 10px;
+}
+#parking-reasons {
+  grid-template-columns: minmax(0, 1fr);
+}
+.pr-reasons .resp-txt small {
+  line-height: 1.35;
+}
+.pr-charges:empty::before {
+  content: "No charges yet. Add one, or tick what applies above and it is added for you.";
+  display: block;
+  padding: 12px 0 4px;
+  color: var(--mute);
+  font-size: 13px;
+}
+.card .pr-charges.pr-bad:empty::before {
+  color: #b5483f;
+}
+.pr-charges .pr-fine {
+  color: var(--text);
+  background: transparent;
+  cursor: default;
+}
+.pr-auto {
+  margin-left: 6px;
+  padding: 1px 8px;
+  border: 1px solid var(--green);
+  border-radius: 99px;
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 600;
+}
+.pr-totals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 12px;
+  color: var(--mute);
+  font-size: 13px;
+}
+.pr-totals:empty {
+  display: none;
+}
+.pr-totals b {
+  color: var(--text);
+}
+#infraction-narrative {
+  min-height: 230px;
+}
+
 /* ===== K9 Caselaws ===== */
 .k9cl .cl-intro{margin:0 0 14px;color:var(--mute)}
 .k9cl .cl-tools{display:flex;flex-direction:column;gap:10px;margin-bottom:18px}

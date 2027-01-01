@@ -26,12 +26,13 @@ POS = {
     "TEAM MEMBER": "Team Member",
     "P/TEAM MEMBER": "Probationary Team Member",
     "TEAM SCOUT": "Team Scout",
+    "P/TEAM SCOUT": "Probationary Team Scout",
 }
 DS, B1, B2 = "Deputy Sheriff", "Deputy Sheriff (Bonus I)", "Deputy Sheriff (Bonus II)"
 # Departmental rank for each assignment. Keep in step with RANK_FOR in js/sed-squad.js.
 RANK_FOR = {
     "SEB": {"Area Commander": "Commander", "Unit Commander": "Captain", "Operations Lieutenant": "Lieutenant", "Operations Sergeant": "Sergeant"},
-    "SED": {"Probationary Team Member": DS, "Team Member": B1, "Team Scout": B2, "Team Leader": "Sergeant", "Detail Commander": "Lieutenant"},
+    "SED": {"Probationary Team Member": DS, "Team Member": B1, "Probationary Team Scout": DS, "Team Scout": B2, "Team Leader": "Sergeant", "Detail Commander": "Lieutenant"},
     "ESD": {"Probationary Tactical Medic": DS, "Tactical Medic": B2, "Crew Chief": B2, "Team Leader": "Sergeant", "Detail Commander": "Lieutenant"},
     "CSD": {"Probationary Tactical Canine Handler": DS, "Tactical Canine Handler": B1, "Senior Tactical Canine Handler": B2, "Team Leader": "Sergeant", "Detail Commander": "Lieutenant"},
     "TT": {"Team Leader": "Sergeant", "Detail Commander": "Lieutenant"},

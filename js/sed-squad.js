@@ -4,7 +4,7 @@
   // Order matters: SEB (the bureau above all three) first, then SED, ESD and CSD.
   const DIV = {
     SEB: ["Area Commander", "Unit Commander", "Operations Lieutenant", "Operations Sergeant"],
-    SED: ["Probationary Team Member", "Team Member", "Team Scout", "Team Leader", "Detail Commander"],
+    SED: ["Probationary Team Member", "Team Member", "Probationary Team Scout", "Team Scout", "Team Leader", "Detail Commander"],
     ESD: ["Probationary Tactical Medic", "Tactical Medic", "Crew Chief", "Team Leader", "Detail Commander"],
     CSD: ["Probationary Tactical Canine Handler", "Tactical Canine Handler", "Senior Tactical Canine Handler", "Team Leader", "Detail Commander"],
     TT: ["Team Leader", "Detail Commander"],
@@ -14,7 +14,7 @@
   const DS = "Deputy Sheriff", B1 = "Deputy Sheriff (Bonus I)", B2 = "Deputy Sheriff (Bonus II)";
   const RANK_FOR = {
     SEB: { "Area Commander": "Commander", "Unit Commander": "Captain", "Operations Lieutenant": "Lieutenant", "Operations Sergeant": "Sergeant" },
-    SED: { "Probationary Team Member": DS, "Team Member": B1, "Team Scout": B2, "Team Leader": "Sergeant", "Detail Commander": "Lieutenant" },
+    SED: { "Probationary Team Member": DS, "Team Member": B1, "Probationary Team Scout": DS, "Team Scout": B2, "Team Leader": "Sergeant", "Detail Commander": "Lieutenant" },
     ESD: { "Probationary Tactical Medic": DS, "Tactical Medic": B2, "Crew Chief": B2, "Team Leader": "Sergeant", "Detail Commander": "Lieutenant" },
     CSD: { "Probationary Tactical Canine Handler": DS, "Tactical Canine Handler": B1, "Senior Tactical Canine Handler": B2, "Team Leader": "Sergeant", "Detail Commander": "Lieutenant" },
     TT: { "Team Leader": "Sergeant", "Detail Commander": "Lieutenant" },
