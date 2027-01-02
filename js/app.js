@@ -3375,58 +3375,248 @@ For the "Patrol Narrative", please try and use general timestamps to log your pa
         addKingAssociatedReport();
         applyDeputyDetails();
       }
-      const citP3 = [
-          "$2,500",
-          "$5,000",
-          "$7,500 + 2 Days Vehicle Impound + 3 Days Suspension License",
-        ],
-        citImp = [
-          "$5,000 + 1 Day Vehicle Impound + 3 Day License Suspension",
-          "$5,000 + 1 Day Vehicle Impound",
-        ],
-        citInfractions = [
-          ["403", "Failure to Produce Driver's License (I)", ["$1,000"]],
-          ["404", "Failure to Produce Vehicle Registration (I)", ["$1,000"]],
-          ["405", "Failure to Produce Proof of Insurance (I)", ["$1,000"]],
-          ["406", "Unregistered Vehicle (I)", citImp],
-          ["407", "No Insurance (I)", citImp],
+      const citInfractions = [
+          ["401", "Driving Without a Valid License (M)", ["Class C Misdemeanor — 30 Minutes to 1 Day Imprisonment + $2,500 Fine + 1 Day Vehicle Impound"]],
+          ["402", "Driving On A Suspended License (M)", ["Class C Misdemeanor — 45 Minutes to 1 Day Imprisonment + $5,000 Fine + 2 Day Vehicle Impound"]],
+          ["403", "Failure to Produce Driver's License (I)", ["Class C Infraction — $1,000 Fine"]],
+          ["404", "Failure to Produce Vehicle Registration (I)", ["Class C Infraction — $1,000 Fine"]],
+          ["405", "Failure to Produce Proof of Insurance (I)", ["Class C Infraction — $1,000 Fine"]],
+          [
+            "406",
+            "Unregistered Vehicle (I)",
+            [
+              "Clause (a) — Class C Infraction — $5,000 Fine + 1 Day Vehicle Impound + 3 Day License Suspension",
+              "Clause (b) — Class C Infraction — $5,000 Fine + 1 Day Vehicle Impound",
+            ],
+          ],
+          [
+            "407",
+            "No Insurance (I)",
+            [
+              "Clause (a) — Class C Infraction — $5,000 Fine + 1 Day Vehicle Impound + 3 Day License Suspension",
+              "Clause (b) — Class C Infraction — $5,000 Fine + 1 Day Vehicle Impound",
+            ],
+          ],
+          [
+            "408",
+            "Hit and Run (M/F)",
+            [
+              "Provision (a) — Class C Misdemeanor — 6 Hours to 1 Day Imprisonment (Property Damage Only)",
+              "Provision (b) — Class A (4) or Class B (3) Felony — 12 Hours to 3 Days Imprisonment (Injury or Death)",
+            ],
+          ],
+          [
+            "409",
+            "Reckless Operation Of an Off-Road or Naval Vehicle (M)",
+            [
+              "Class C Misdemeanor — 1 Hour to 1 Day Imprisonment + $2,500 Fine",
+              "Class C Misdemeanor — 1 Hour to 1 Day Imprisonment + $5,000 Fine",
+              "Class C Misdemeanor — 1 Hour to 1 Day Imprisonment + $15,000 Fine + 7 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
           [
             "410",
             "Speeding (I)",
-            ["$2,500", "$5,000", "$8,000 + 2 Days Impounding Vehicle + 3 Days Suspension License"],
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $8,000 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
           ],
           [
             "411",
             "Excessive Speeding (I)",
             [
-              "$8,000",
-              "$8,000 + 2 Days Suspension License + 1 Day Vehicle Impound",
-              "$12,000 + 4 Days Suspension License + 3 Days Vehicle Impound",
-              "$15,000 + 7 Days Suspension License + 7 Days Vehicle Impound",
-              "$20,000 + 10 Days Suspension License + 10 Days Vehicle Impound",
+              "Class C Infraction — $8,000 Fine",
+              "Class C Infraction — $8,000 Fine + 2 Days License Suspension + 1 Day Vehicle Impound",
+              "Class C Infraction — $12,000 Fine + 4 Days License Suspension + 3 Days Vehicle Impound",
+              "Class C Infraction — $15,000 Fine + 7 Days License Suspension + 7 Days Vehicle Impound",
+              "Class C Infraction — $20,000 Fine + 10 Days License Suspension + 10 Days Vehicle Impound",
             ],
           ],
-          ["412", "Failure to Yield/Stop to a Traffic Control Device (I)", citP3],
-          ["413", "Failure to Yield at Intersection (I)", citP3],
-          ["414", "Failure to Yield Entering Roadway (I)", citP3],
-          ["415", "Failure to Yield for Crosswalk (I)", citP3],
-          ["416", "Failure to Yield to an Emergency Vehicle (I)", citP3],
-          ["417", "Improper Lane Entry while Turning (I)", citP3],
-          ["421", "Drive Without Headlights (I)", ["$2,500"]],
-          ["422", "Unsafe Reversing (I)", citP3],
-          ["423", "Obstructing Traffic (I)", citP3],
-          ["424", "Driving Against One-Way Traffic (I)", citP3],
-          ["425", "Imprudent Driving (I)", citP3],
-          ["428", "Illegal Usage of Hydraulics (I)", citP3],
-          ["429", "Tinted Windows (I)", ["$1,000", "$2,500", "$5,000"]],
-          ["434", "Possession of Open Container (I)", ["$1,000"]],
-          ["435", "Failure to Wear a Seatbelt/Safety Equipment (I)", ["$1,000"]],
-          ["436", "Operation of Unsafe Motor Vehicle (I)", ["$2,000 + 2 Days Vehicle Impound"]],
+          [
+            "412",
+            "Failure to Yield/Stop to a Traffic Control Device (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "413",
+            "Failure to Yield at Intersection (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "414",
+            "Failure to Yield Entering Roadway (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "415",
+            "Failure to Yield for Crosswalk (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "416",
+            "Failure to Yield to an Emergency Vehicle (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "417",
+            "Improper Lane Entry while Turning (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "418",
+            "Prohibited Parking (I)",
+            [
+              "Class C Infraction — $1,000 Fine",
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine (Vehicle may be impounded for 1 Day if obstructing traffic or posing a public risk)",
+            ],
+          ],
+          ["419", "Reckless Driving (M)", ["Class C Misdemeanor — 1 Hour to 1 Day Imprisonment + $5,000 Fine + 3 Day Vehicle Impound + 3 Day License Suspension"]],
+          ["420", "Vehicular Endangerment (F)", ["Class A (4), Class B (3), or Class C (2) Felony — 1 to 5 Days Imprisonment + $10,000 Fine + 7 Day Vehicle Impound + 7 Day License Suspension"]],
+          ["421", "Drive Without Headlights (I)", ["Class C Infraction — $2,500 Fine"]],
+          [
+            "422",
+            "Unsafe Reversing (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "423",
+            "Obstructing Traffic (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "424",
+            "Driving Against One-Way Traffic (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "425",
+            "Imprudent Driving (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "426",
+            "Use of an Electronic Device while Driving (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine",
+            ],
+          ],
+          [
+            "427",
+            "Vehicular Noise Violation (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "428",
+            "Illegal Usage of Hydraulics (I)",
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 2 Days Vehicle Impound + 3 Days License Suspension",
+            ],
+          ],
+          [
+            "429",
+            "Tinted Windows (I)",
+            [
+              "Class C Infraction — $1,000 Fine",
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+            ],
+          ],
+          [
+            "430",
+            "Impaired Driving [DUI] (M)",
+            [
+              "Class C Misdemeanor — 3 Hours Imprisonment + 3 Days License Suspension + 3 Days Vehicle Impound + $5,000 Fine",
+              "Class C Misdemeanor — 6 Hours Imprisonment + 7 Days License Suspension + 7 Days Vehicle Impound + $8,000 Fine",
+              "Class C Misdemeanor — 1 Day Imprisonment (Upgraded to Felony [2]) + 10 Days License Suspension + 10 Days Vehicle Impound + $12,000 Fine",
+            ],
+          ],
+          [
+            "431",
+            "Refusal to Submit to Testing (M)",
+            [
+              "Class C Misdemeanor — 3 Hours Imprisonment + 3 Days License Suspension + 3 Days Vehicle Impound + $5,000 Fine",
+              "Class C Misdemeanor — 6 Hours Imprisonment + 7 Days License Suspension + 7 Days Vehicle Impound + $8,000 Fine",
+              "Class C Misdemeanor — 1 Day Imprisonment (Upgraded to Felony [2]) + 10 Days License Suspension + 10 Days Vehicle Impound + $12,000 Fine",
+            ],
+          ],
+          [
+            "432",
+            "Motor Vehicle Contest (M/F)",
+            [
+              "Provision (a) — Class C Misdemeanor — 1 Hour to 1 Day Imprisonment + 7 Days License Suspension + $5,500 Fine + 7 Days Vehicle Impound",
+              "Provision (b) — Class C (5) Felony — 1 to 3 Days Imprisonment + 7 Days License Suspension + $15,000 Fine + 10 Days Vehicle Impound (Charge 115 Evading a Peace Officer additionally)",
+            ],
+          ],
+          ["433", "Jaywalking (I)", ["Class C Infraction — $1,500 Fine"]],
+          ["434", "Possession of Open Container (I)", ["Class C Infraction — $1,000 Fine"]],
+          ["435", "Failure to Wear a Seatbelt/Safety Equipment (I)", ["Class C Infraction — $1,000 Fine"]],
+          ["436", "Operation of Unsafe Motor Vehicle (I)", ["Class C Infraction — $2,000 Fine + 2 Days Vehicle Impound"]],
+          ["437", "Operating an Aircraft Without A License (M)", ["Class C Misdemeanor — 2 to 5 Days Imprisonment"]],
+          ["438", "Reckless Operation Of An Aircraft (F)", ["Class C (3) Felony — 2 to 6 Days Imprisonment + Pilot's License Revocation + $50,000 Fine + 3 Days Vehicle Impound"]],
+          // 439 is suspended in the penal code, so it is not offered.
+          ["440", "Aerial Evasion (F)", ["Class C (4) Felony — 2 to 4 Days Imprisonment + $100,000 Fine + 7 Days Vehicle Impound"]],
+          ["441", "Negligent Operation of Bicycle (I)", ["Class C Infraction — $2,500 Fine"]],
           [
             "442",
             "Operation of an Unauthorized Vehicle on Vespucci Beach (I)",
-            ["$2,500", "$5,000", "$7,500 + 3 Day Vehicle Impound + 3 Day License Suspension"],
+            [
+              "Class C Infraction — $2,500 Fine",
+              "Class C Infraction — $5,000 Fine",
+              "Class C Infraction — $7,500 Fine + 3 Day Vehicle Impound + 3 Day License Suspension",
+            ],
           ],
+          ["443", "Street Takeover (F)", ["Class C (5) Felony — 1 to 3 Days Imprisonment + 7 Day License Suspension + $20,000 Fine + 7 Days Vehicle Impound (Vehicle may be impounded for 14 Days if offender flees; Charge 115 Evading a Peace Officer additionally)"]],
         ];
       const citEsc = (x) =>
         String(x ?? "")
